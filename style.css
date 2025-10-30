@@ -1,0 +1,37 @@
+body {
+    font-family: Comic Sans MS;
+    text-align: center;
+}
+
+footer {
+    background-color: #00838F;
+    color: #B2DFDB;
+    padding: 10 px;
+}
+
+header {
+    background-color: #00838F;
+    color: #B2DFDB;
+    padding: 10 px;
+}
+
+main {
+
+}
+
+aside {
+    height: 50%;
+    width: 600 px;
+    overflow: auto;
+    background-color: #B2DFDB;
+}
+
+section {
+    height: 50%;
+    width: 600 px;
+    overflow: auto;
+}
+
+.h2 {
+    background-color: #00838F;
+}
